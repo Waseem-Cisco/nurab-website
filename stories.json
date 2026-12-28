@@ -1,15 +1,15 @@
 {
-  "id": "fatihah-wings",
+  "id": "baqarah-mirror",
   "title": {
-    "en": "Al-Fatihah · the two wings",
-    "ur": "سورہ فاتحہ · دو پَر"
+    "en": "Al-Baqarah · built like a mirror",
+    "ur": "سورہ بقرہ · ایک آئینہ"
   },
   "length": {
-    "en": "1½ min",
-    "ur": "ڈیڑھ منٹ"
+    "en": "2 min",
+    "ur": "دو منٹ"
   },
-  "video": "https://nurab.app/stories/fatihah-wings.mp4",
-  "poster": "https://nurab.app/stories/fatihah-wings.jpg",
+  "video": "https://nurab.app/stories/baqarah-mirror.mp4",
+  "poster": "https://nurab.app/stories/baqarah-mirror.jpg",
   "stories": [
     {
       "id": "baqarah-mirror",
