@@ -9,5 +9,41 @@
     "ur": "ڈیڑھ منٹ"
   },
   "video": "https://nurab.app/stories/fatihah-wings.mp4",
-  "poster": "https://nurab.app/stories/fatihah-wings.jpg"
+  "poster": "https://nurab.app/stories/fatihah-wings.jpg",
+  "stories": [
+    {
+      "id": "baqarah-mirror",
+      "title": {
+        "en": "Al-Baqarah · built like a mirror",
+        "ur": "سورہ بقرہ · ایک آئینہ"
+      },
+      "short": {
+        "en": "Al-Baqarah",
+        "ur": "سورہ بقرہ"
+      },
+      "length": {
+        "en": "2 min",
+        "ur": "دو منٹ"
+      },
+      "video": "https://nurab.app/stories/baqarah-mirror.mp4",
+      "poster": "https://nurab.app/stories/baqarah-mirror.jpg"
+    },
+    {
+      "id": "fatihah-wings",
+      "title": {
+        "en": "Al-Fatihah · the two wings",
+        "ur": "سورہ فاتحہ · دو پَر"
+      },
+      "length": {
+        "en": "1½ min",
+        "ur": "ڈیڑھ منٹ"
+      },
+      "video": "https://nurab.app/stories/fatihah-wings.mp4",
+      "poster": "https://nurab.app/stories/fatihah-wings.jpg",
+      "short": {
+        "en": "Al-Fatihah",
+        "ur": "سورہ فاتحہ"
+      }
+    }
+  ]
 }
