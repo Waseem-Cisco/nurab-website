@@ -12,23 +12,6 @@
   "poster": "https://nurab.app/stories/fatihah-wings.jpg",
   "stories": [
     {
-      "id": "sparkle-test-1",
-      "title": {
-        "en": "Al-Baqarah · built like a mirror",
-        "ur": "سورہ بقرہ · ایک آئینہ"
-      },
-      "short": {
-        "en": "Test",
-        "ur": "Test"
-      },
-      "length": {
-        "en": "2 min",
-        "ur": "دو منٹ"
-      },
-      "video": "https://nurab.app/stories/baqarah-mirror.mp4",
-      "poster": "https://nurab.app/stories/baqarah-mirror.jpg"
-    },
-    {
       "id": "baqarah-mirror",
       "title": {
         "en": "Al-Baqarah · built like a mirror",
